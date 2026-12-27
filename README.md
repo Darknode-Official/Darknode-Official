@@ -12,11 +12,11 @@ Start with the free domain check at **[darknode.ai](https://darknode.ai)**: emai
 | [**Desktop app**](https://github.com/Darknode-Official/darknode-app) | The Deck for macOS, Windows and Linux, plus native scans that run only on your own machine and domains you prove you own |
 | [**Darknode CLI**](https://github.com/Darknode-Official/darknode-cli) | The same checks from your terminal, the `darknode mcp` server, and Nexus |
 | [**Scan Action**](https://github.com/Darknode-Official/scan-action) | Code scanning on every pull request; fails only on new high or critical findings, and your code never leaves your runner |
-| [**Nexus**](https://github.com/Darknode-Official/nexus) | One coding agent over Claude Code, the Gemini CLI, Codex, OpenCode, Aider and local Ollama models |
+| [**Nexus**](https://github.com/Darknode-Official/darknode-cli/blob/main/docs/NEXUS.md) | One coding agent over Claude Code, the Gemini CLI, Codex, OpenCode, Aider and local Ollama models |
 
 ## Team training
 
-Browser-based practice for security teams: [CITADEL](https://github.com/Darknode-Official/darknode-citadel) (SOC triage and detection), [ORACLE](https://github.com/Darknode-Official/darknode-oracle) (threat intelligence), [PHANTOM](https://github.com/Darknode-Official/darknode-phantom) (network traffic analysis) and [SPECTRE](https://github.com/Darknode-Official/darknode-spectre) (cloud posture).
+Browser-based practice for security teams: [CITADEL](https://github.com/Darknode-Official/darknode-citadel) (SOC triage and detection) and [ORACLE](https://github.com/Darknode-Official/darknode-oracle) (threat intelligence).
 
 ## Responsible use
 
