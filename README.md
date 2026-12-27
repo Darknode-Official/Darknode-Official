@@ -9,7 +9,7 @@ Start with the free domain check at **[darknode.ai](https://darknode.ai)**: emai
 | | |
 |---|---|
 | [**darknode.ai**](https://darknode.ai) · [source](https://github.com/Darknode-Official/darknode-web) | The Deck: a shared workspace for findings, monitors and reports, in the browser |
-| [**Desktop app**](https://github.com/Darknode-Official/darknode-app) | The Deck for macOS, Windows and Linux, plus native checks that run only on domains you prove you own |
+| [**Desktop app**](https://github.com/Darknode-Official/darknode-app) | The Deck for macOS, Windows and Linux, plus native scans that run only on your own machine and domains you prove you own |
 | [**Darknode CLI**](https://github.com/Darknode-Official/darknode-cli) | The same checks from your terminal, the `darknode mcp` server, and Nexus |
 | [**Scan Action**](https://github.com/Darknode-Official/scan-action) | Code scanning on every pull request; fails only on new high or critical findings, and your code never leaves your runner |
 | [**Nexus**](https://github.com/Darknode-Official/nexus) | One coding agent over Claude Code, the Gemini CLI, Codex, OpenCode, Aider and local Ollama models |
